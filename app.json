@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "rental-app",
+    "name": "Rental App",
     "slug": "rental-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,6 +16,11 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.madhavkarthickki.rentalapp",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ],
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +29,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "updates": {
+      "enabled": true,
+      "fallbackToCacheTimeout": 0
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
     }
   }
 }
