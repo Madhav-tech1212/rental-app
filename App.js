@@ -37,6 +37,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Rental App v1.0</Text>
+      <Text style={styles.title}>SL Rental Buildings</Text>
       
       <View style={styles.updateSection}>
         <Text style={styles.updateText}>{updateStatus}</Text>
