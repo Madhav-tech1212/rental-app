@@ -35,10 +35,16 @@
     ],
     "updates": {
       "enabled": true,
-      "fallbackToCacheTimeout": 0
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/a7c6288c-96a0-44d5-a914-b12fe50f09ad"
     },
     "runtimeVersion": {
       "policy": "sdkVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a7c6288c-96a0-44d5-a914-b12fe50f09ad"
+      }
     }
   }
 }
